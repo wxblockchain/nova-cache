@@ -1,12 +1,12 @@
-module github.com/china-wanxiang-blockchain/nova-cache
+module github.com/wxblockchain/nova-cache
 
 go 1.24.5
 
 require (
 	github.com/allegro/bigcache/v3 v3.1.0
-	github.com/china-wanxiang-blockchain/nova-common v0.3.0
 	github.com/goccy/go-json v0.10.5
 	github.com/redis/go-redis/v9 v9.17.2
+	github.com/wxblockchain/nova-common v0.6.1
 )
 
 require (

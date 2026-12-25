@@ -2,8 +2,8 @@ package cache
 
 import (
 	"context"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache/ratelimit"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-cache/cache/ratelimit"
+	"github.com/wxblockchain/nova-common/logger"
 	"os"
 	"testing"
 )

@@ -2,7 +2,7 @@ package cache
 
 import (
 	"context"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache/ratelimit"
+	"github.com/wxblockchain/nova-cache/cache/ratelimit"
 )
 
 const (

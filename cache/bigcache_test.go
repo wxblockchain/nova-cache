@@ -2,7 +2,7 @@ package cache
 
 import (
 	"context"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-common/logger"
 	"testing"
 	"time"
 )

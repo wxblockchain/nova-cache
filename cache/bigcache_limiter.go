@@ -3,7 +3,7 @@ package cache
 import (
 	"context"
 	"errors"
-	"github.com/china-wanxiang-blockchain/nova-cache/cache/ratelimit"
+	"github.com/wxblockchain/nova-cache/cache/ratelimit"
 	"time"
 )
 

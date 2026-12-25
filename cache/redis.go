@@ -3,7 +3,7 @@ package cache
 import (
 	"context"
 	"errors"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-common/logger"
 	"github.com/goccy/go-json"
 	"github.com/redis/go-redis/v9"
 	"strings"
