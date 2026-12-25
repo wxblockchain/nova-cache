@@ -175,3 +175,7 @@ func (r *redisCache) Expire(ctx context.Context, key string, duration time.Durat
 func (r *redisCache) Close(ctx context.Context) error {
 	return r.instance.Close()
 }
+
+func (r *redisCache) Ping(ctx context.Context) error {
+	return r.instance.Ping(ctx).Err()
+}

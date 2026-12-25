@@ -3,7 +3,7 @@
 In-memory and Redis caching and rate limiting for Go.
 
 ```sh
-go get github.com/china-wanxiang-blockchain/nova-cache@v0.1.0
+go get github.com/china-wanxiang-blockchain/nova-cache@v0.2.0
 ```
 
 [使用说明](docs/readme.md)

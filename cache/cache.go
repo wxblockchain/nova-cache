@@ -95,6 +95,9 @@ type Cache interface {
 	// 参数
 	//   ctx - 上下文
 	Close(ctx context.Context) error
+
+	//Ping 检查缓存是否正常
+	Ping(ctx context.Context) error
 }
 
 type AdvanceCache interface {
@@ -359,6 +362,11 @@ func (c *cacheHolder) Close(ctx context.Context) error {
 func (c *cacheHolder) Expire(ctx context.Context, key string, duration time.Duration) error {
 	key = formatKey(c.projectName, c.serviceName, key)
 	return c.instance.Expire(ctx, key, duration)
+}
+
+//Ping 检查缓存是否正常
+func (c *cacheHolder) Ping(ctx context.Context) error {
+	return c.instance.Ping(ctx)
 }
 
 // GlobalSet

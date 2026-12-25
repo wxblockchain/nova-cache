@@ -243,6 +243,11 @@ func (b *bigCache) Close(ctx context.Context) error {
 	return b.instance.Close()
 }
 
+//Ping 检查缓存是否正常
+func (b *bigCache) Ping(ctx context.Context) error {
+	return nil
+}
+
 func (b *bigCache) get(ctx context.Context, key string) (*cacheValue, error) {
 	v, err := b.instance.Get(key)
 	if err != nil {
